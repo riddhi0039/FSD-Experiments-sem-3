@@ -1,0 +1,9 @@
+# Query all students
+query {
+  students { id name age branch }
+}
+
+# Query one student (run separately)
+query {
+  student(id: "1") { name branch }
+}
