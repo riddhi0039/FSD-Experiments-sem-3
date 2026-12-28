@@ -69,5 +69,3 @@ git add Experiment-01-Event-Loop
 git commit -m "Experiment 01: Node.js event loop"
 git push
 ```
-
-Repeat in experiment order. Do not claim a screenshot, test, commit, or deployment until you have actually completed it.
