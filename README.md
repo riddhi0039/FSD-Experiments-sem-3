@@ -45,7 +45,6 @@ This repository contains implementations and run instructions for all 12 experim
 6. Each experiment contains its own `screenshots/` folder. Save genuine screenshots there after running and verifying the experiment. The root `output/` folder is also provided to match the submission instruction sheet.
 7. Replace the student placeholders above before submitting.
 
-## Screenshot checklist
 
 - [-] Experiment 01 — terminal output showing events and event-loop callbacks
 - [-] Experiment 02 — terminal output showing file create/read/append/delete
@@ -59,10 +58,6 @@ This repository contains implementations and run instructions for all 12 experim
 - [-] Experiment 10 — Git commit/push and GitHub repository
 - [-] Experiment 11 — Docker build, running container and API response
 - [-] Experiment 12 — React app, API and (if deployed) Render URL
-
-## Git submission
-
-The instruction sheet asks for a separate commit and push after each experiment. Example:
 
 ```bash
 git add Experiment-01-Event-Loop
